@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close" />
+</head>
+<body class="bg-black text-white font-sans">
+
+<nav class="fixed top-0 left-0 w-full z-50 bg-black/30 backdrop-blur-md py-4 px-6">
+  <div class="max-w-6xl mx-auto flex justify-between items-center">
+    <h1 class="text-white font-bold text-lg">Muhammad Usman</h1>
+    <div class="flex items-center gap-6">
+      <ul class="hidden md:flex gap-6 text-sm text-gray-300">
+        <li><a href="#what" class="hover:text-yellow-400">What i do</a></li>
+        <li><a href="#skills" class="hover:text-yellow-400">Skills</a></li>
+        <li><a href="#education" class="hover:text-yellow-400">Education</a></li>
+        <li><a href="#projects" class="hover:text-yellow-400">Projects</a></li>
+      </ul>
+      <a href="Resume.pdf" download
+         class="bg-yellow-400 text-black font-medium text-sm px-4 py-2 rounded-full hover:bg-yellow-300 transition-all duration-200">
+        Resume
+      </a>
+    </div>
+  </div>
+</nav>
+
+<section class="max-w-6xl mx-auto pt-36 px-6">
+  <div class="md:flex items-start">
+    <div class="md:w-1/3 text-center md:text-left">
+      <img src="profile.png" alt="Profile" class="rounded-[40px] mx-auto md:mx-0 mb-4 w-72 h-65">
+    </div>
+    <div class="md:w-2/3 mt-6 md:mt-0 md:pl-12">
+      <p class="text-gray-400">Hello Everyone </p>
+      <h1 class="text-4xl md:text-5xl font-bold mt-2">I'm Muhammad Usman</h1>
+      <h2 class="text-2xl mt-1">I am a <span class="font-bold text-yellow-400">|</span></h2>
+      <br><hr style="border: none; border-top: 1px solid lightgray;" />
+      <div class="flex flex-wrap items-center gap-6 mt-6 text-gray-300 text-sm">
+        <p><i class="fa-regular fa-calendar-days text-yellow-400 mr-2"></i>06.03.2007</p>
+        <p><i class="fa-brands fa-whatsapp text-yellow-400 mr-2"></i>+92313-3861428</p>
+        <p><i class="fa-solid fa-envelope text-yellow-400 mr-2"></i>usmanyousuf1999@gmail.com</p>
+      </div>
+      <div class="mt-2 text-sm text-gray-300">
+        <p><i class="fa-solid fa-location-dot text-yellow-400 mr-2"></i>Karachi, Pakistan</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 mt-4">
+  <p class="text-gray-400 text-sm leading-relaxed text-center md:text-left">
+    I'm deeply passionate about technology and creativity, which has driven me to explore diverse fields including web development, graphic design, and sales. With a strong foundation in front-end technologies like HTML, CSS, Bootstrap, and Tailwind, and working with frameworks like React and backend tools such as Node.js and Python, I enjoy building responsive and user-friendly websites. My creative mindset also extends into graphic designing, where I bring ideas to life through visuals. In addition, I am beginning my journey in sales, eager to understand customer needs and deliver value through communication and strategy. My passion for learning and adaptability helps me grow across all these fields.
+  </p>
+</section>
+
+<section id="what" class="bg-black py-16 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-xl font-semibold text-white mb-12">
+      <span class="border-b-4 border-yellow-400 pb-1">What I Do</span>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="flex bg-black rounded-xl p-4 border border-gray-800 shadow-md">
+        <div class="flex flex-col items-center gap-2 w-1/4">
+          <div class="bg-yellow-400 text-black p-4 rounded-full text-xl">
+            <i class="fa-solid fa-code"></i>
+          </div>
+        </div>
+        <div class="w-3/4 text-sm text-gray-300">
+          <p class="text-white font-semibold text-base mb-1">Web Development</p>
+          <p>Building responsive and interactive websites with modern technologies.</p>
+        </div>
+      </div>
+
+      <div class="flex bg-black rounded-xl p-4 border border-gray-800 shadow-md">
+        <div class="flex flex-col items-center gap-2 w-1/4">
+          <div class="bg-yellow-400 text-black p-4 rounded-full text-xl">
+            <i class="fa-solid fa-paintbrush"></i>
+          </div>
+        </div>
+        <div class="w-3/4 text-sm text-gray-300">
+          <p class="text-white font-semibold text-base mb-1">Web Designing</p>
+          <p>Creating user-friendly UI/UX designs tailored to client needs.</p>
+        </div>
+      </div>
+
+      <div class="flex bg-black rounded-xl p-4 border border-gray-800 shadow-md relative">
+        <div class="flex flex-col items-center gap-2 w-1/4 relative">
+          <div class="relative">
+            <div class="bg-yellow-400 text-black p-4 rounded-full text-xl">
+              <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <span class="absolute -top-2 -right-2 bg-black text-white text-[10px] px-2 py-0.5 rounded-full border border-yellow-400">Fresher</span>
+          </div>
+        </div>
+        <div class="w-3/4 text-sm text-gray-300">
+          <p class="text-white font-semibold text-base mb-1">Graphic Designing</p>
+          <p>Designing logos, posters, and social media content with creative visuals.</p>
+        </div>
+      </div>
+
+      <div class="flex bg-black rounded-xl p-4 border border-gray-800 shadow-md">
+        <div class="flex flex-col items-center gap-2 w-1/4">
+          <div class="bg-yellow-400 text-black p-4 rounded-full text-xl">
+            <i class="fa-solid fa-video"></i>
+          </div>
+        </div>
+        <div class="w-3/4 text-sm text-gray-300">
+          <p class="text-white font-semibold text-base mb-1">Video Editing</p>
+          <p>Editing professional and engaging videos for digital platforms.</p>
+        </div>
+      </div>
+
+      <div class="flex bg-black rounded-xl p-4 border border-gray-800 shadow-md relative">
+        <div class="flex flex-col items-center gap-2 w-1/4 relative">
+          <div class="relative">
+            <div class="bg-yellow-400 text-black p-4 rounded-full text-xl">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <span class="absolute -top-2 -right-2 bg-black text-white text-[10px] px-2 py-0.5 rounded-full border border-yellow-400">Fresher</span>
+          </div>
+        </div>
+        <div class="w-3/4 text-sm text-gray-300">
+          <p class="text-white font-semibold text-base mb-1">Sales Agent</p>
+          <p>Communicating with clients and promoting services with sales strategies.</p>
+        </div>
+      </div>
+<div class="flex bg-black rounded-xl p-4 border border-gray-800 shadow-md">
+  <div class="flex flex-col items-center gap-2 w-1/4">
+    <div class="bg-yellow-400 text-black p-4 rounded-full text-xl">
+      <i class="fa-solid fa-building"></i>
+    </div>
+  </div>
+  <div class="w-3/4 text-sm text-gray-300">
+    <p class="text-white font-semibold text-base mb-1">Office Automation</p>
+    <p>Using digital tools like MS Office and Google Workspace to automate routine tasks and improve workflow.</p>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+<section id="skills" class="bg-black py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-2xl font-bold text-white mb-10 tracking-wide">
+      <span class="border-b-4 border-yellow-400 pb-1">Skills</span>
+    </h2>
+    <ul class="space-y-6 text-sm text-gray-300 list-disc pl-5">
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">HTML</span>
+          <span class="text-yellow-400 text-xs">95%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 95%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">CSS</span>
+          <span class="text-yellow-400 text-xs">90%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 90%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">Bootstrap</span>
+          <span class="text-yellow-400 text-xs">85%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 85%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">Tailwind</span>
+          <span class="text-yellow-400 text-xs">90%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 90%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">React</span>
+          <span class="text-yellow-400 text-xs">80%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 80%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">Node.js</span>
+          <span class="text-yellow-400 text-xs">75%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 75%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">Python</span>
+          <span class="text-yellow-400 text-xs">70%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 70%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">PHP</span>
+          <span class="text-yellow-400 text-xs">70%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 85%"></div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-white">Communication</span>
+          <span class="text-yellow-400 text-xs">90%</span>
+        </div>
+        <div class="w-full bg-gray-800 rounded-full h-2">
+          <div class="bg-yellow-400 h-2 rounded-full" style="width: 90%"></div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<section id="education" class="bg-black py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-2xl font-bold text-white mb-10 tracking-wide">
+      <span class="border-b-4 border-yellow-400 pb-1">Education</span>
+    </h2>
+    <ul class="space-y-6 text-sm text-gray-300 list-disc list-inside">
+      <li >
+       Matriculation (Science) –  <span class="text-yellow-400 font-semibold">Passed with 82.2%</span>
+      </li>
+      <li>
+        Aptech Certified Diploma in Software Engineering – <span class="text-yellow-400 font-semibold">Complete</span>
+      </li>
+      <li>
+       College (1st Year) –  <span class="text-yellow-400 font-semibold">In Process</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<section id="projects" class="bg-black py-16 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-xl font-semibold text-white mb-12">
+      <span class="border-b-4 border-yellow-400 pb-1">Projects</span>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Project 1 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-xl shadow-md cursor-pointer">
+        <div class="p-4">
+          <h3 class="text-lg font-semibold text-yellow-400 mb-2">Hospital Management (MERN Stack)</h3>
+          <p class="text-sm text-gray-300">A complete hospital management system built with MERN stack, focusing on efficiency and trust.</p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-xl shadow-md cursor-pointer">
+        <div class="p-4">
+          <h3 class="text-lg font-semibold text-yellow-400 mb-2">Fitness Tracker (MERN Stack)</h3>
+          <p class="text-sm text-gray-300">A fitness tracking app to monitor nutrition and workouts using the MERN stack.</p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-xl shadow-md cursor-pointer">
+        <div class="p-4">
+          <h3 class="text-lg font-semibold text-yellow-400 mb-2">EduVenture (R Programming)</h3>
+          <p class="text-sm text-gray-300">An education analytics platform leveraging R programming for data insights.</p>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-xl shadow-md cursor-pointer">
+        <div class="p-4">
+          <h3 class="text-lg font-semibold text-yellow-400 mb-2">DVD Store (C#)</h3>
+          <p class="text-sm text-gray-300">A DVD store management application built with C# for inventory and sales tracking.</p>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-xl shadow-md cursor-pointer">
+        <div class="p-4">
+          <h3 class="text-lg font-semibold text-yellow-400 mb-2">Keansburg Park (HTML & CSS)</h3>
+          <p class="text-sm text-gray-300">A static website for Keansburg Park, designed using HTML and CSS for a clean layout.</p>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-xl shadow-md cursor-pointer">
+        <div class="p-4">
+          <h3 class="text-lg font-semibold text-yellow-400 mb-2">Religious Festival (HTML & CSS)</h3>
+          <p class="text-sm text-gray-300">A landing page for a Religious Festival, highlighting traditions and celebrations using HTML & CSS.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div id="projectModal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+  <div class="bg-white text-black w-full max-w-3xl rounded-lg overflow-hidden relative">
+    
+    <div class="swiper modalSwiper">
+      <div class="swiper-wrapper" id="modalImages"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="p-4">
+      <h2 id="modalTitle" class="text-xl font-bold mb-2"></h2>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+</div>
+
+<br><br>
+<div id="topButton" class="hidden fixed bottom-4 right-4">
+  <button onclick="scrollToTop()" class="bg-yellow-400 text-black px-4 py-2 rounded-full shadow-md hover:bg-yellow-300 transition-all">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+</div>
+
+<script>
+
+
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  window.addEventListener("scroll", () => {
+    const btn = document.getElementById("topButton");
+    if (window.scrollY > 200) {
+      btn.classList.remove("hidden");
+    } else {
+      btn.classList.add("hidden");
+    }
+  });
+</script>
+
+</body>
+</html>
